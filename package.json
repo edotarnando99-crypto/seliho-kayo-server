@@ -1,0 +1,12 @@
+{
+  "name": "seliho-kayo-server",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Backend pusat Seliho Kayo: auth + OTP + pembayaran QRIS Midtrans + webhook + sinkronisasi. Tanpa dependensi eksternal (Node >= 22.5).",
+  "engines": { "node": ">=22.5" },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env index.js",
+    "dev": "node --env-file-if-exists=.env --watch index.js"
+  }
+}
